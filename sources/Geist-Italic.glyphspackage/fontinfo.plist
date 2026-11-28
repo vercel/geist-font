@@ -1473,6 +1473,7 @@ t = -20;
 "@MMK_R_T" = -20;
 };
 "@MMK_L_E" = {
+Nu = -5;
 "@MMK_R_V" = 15;
 "@MMK_R_Y" = -20;
 "@MMK_R_a" = -2;
@@ -2383,6 +2384,7 @@ iotadieresistonos.ss08 = -4;
 "@MMK_R_z" = -10;
 };
 "@MMK_L_B" = {
+Epsilon = -19;
 "@MMK_R_A" = -18;
 "@MMK_R_O" = -10;
 "@MMK_R_T" = -40;
@@ -2427,6 +2429,7 @@ t = -20;
 "@MMK_R_T" = -20;
 };
 "@MMK_L_E" = {
+Nu = -10;
 "@MMK_R_V" = 15;
 "@MMK_R_Y" = -20;
 "@MMK_R_a" = -8;
@@ -3358,6 +3361,7 @@ iotadieresistonos.ss08 = 62;
 "@MMK_R_z" = -20;
 };
 "@MMK_L_B" = {
+Epsilon = -5;
 "@MMK_R_A" = -40;
 "@MMK_R_O" = -10;
 "@MMK_R_T" = -30;
@@ -3402,6 +3406,7 @@ t = -20;
 "@MMK_R_T" = -20;
 };
 "@MMK_L_E" = {
+Nu = -3;
 "@MMK_R_V" = 4;
 "@MMK_R_Y" = -20;
 "@MMK_R_a" = -16;
