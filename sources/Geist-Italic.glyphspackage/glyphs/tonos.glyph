@@ -1,0 +1,69 @@
+{
+glyphname = tonos;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (156,530);
+}
+);
+layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
+shapes = (
+{
+closed = 1;
+nodes = (
+(159,598,l),
+(271,738,l),
+(237,738,l),
+(131,598,l)
+);
+}
+);
+width = 200;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (156,530);
+}
+);
+layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
+shapes = (
+{
+closed = 1;
+nodes = (
+(167,598,l),
+(277,738,l),
+(185,738,l),
+(107,598,l)
+);
+}
+);
+width = 200;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (158,540);
+}
+);
+layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
+shapes = (
+{
+closed = 1;
+nodes = (
+(214,606,l),
+(324,756,l),
+(154,756,l),
+(84,606,l)
+);
+}
+);
+width = 220;
+}
+);
+unicode = 900;
+}
