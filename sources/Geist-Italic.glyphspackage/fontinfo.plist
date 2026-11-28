@@ -1343,55 +1343,139 @@ weightClass = 900;
 );
 kerningLTR = {
 "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14" = {
-Chi = {
-iotadieresistonos = -10;
-iotadieresistonos.ss08 = -10;
-};
-Gamma = {
-iotadieresis = -30;
-iotadieresis.ss08 = -20;
-iotadieresistonos = -60;
-iotadieresistonos.ss08 = -60;
+Tau = {
 pi = -80;
 mu = -80;
+iotadieresis = -30;
+iotadieresis.ss08 = -20;
+iotadieresistonos = -50;
+iotadieresistonos.ss08 = -50;
+lambda = -70;
+theta = -80;
+zeta = -80;
+};
+Gamma = {
+pi = -80;
+mu = -80;
+iotadieresis = -30;
+iotadieresis.ss08 = -20;
+iotadieresistonos = -50;
+iotadieresistonos.ss08 = -50;
+lambda = -70;
+theta = -80;
+zeta = -80;
+};
+tau = {
+alpha = -20;
+alphatonos = -20;
+omicron = -20;
+omicrontonos = -20;
+epsilon = -20;
+epsilontonos = -20;
+sigma = -20;
+sigmafinal = -20;
+omega = -20;
+omegatonos = -20;
+theta = -20;
+delta = -20;
+phi = -20;
+};
+omicron = {
+tau = -20;
+};
+omicrontonos = {
+tau = -20;
+};
+epsilon = {
+tau = -20;
+};
+epsilontonos = {
+tau = -20;
+};
+omega = {
+tau = -20;
+};
+omegatonos = {
+tau = -20;
+};
+beta = {
+tau = -20;
+};
+delta = {
+tau = -20;
+iotadieresistonos = -10;
+};
+theta = {
+tau = -20;
+};
+rho = {
+tau = -20;
+};
+phi = {
+tau = -20;
+};
+Chi = {
+Upsilondieresis = 0;
+Upsilondieresis.ss08 = 0;
+iotadieresistonos = -10;
+iotadieresistonos.ss08 = -10;
 };
 Iotadieresis = {
 Iotadieresis = -6;
 };
 Iotadieresis.ss08 = {
-Iotadieresis.ss08 = -6;
+Iotadieresis.ss08 = 14;
 };
 Kappa = {
 iotadieresistonos = -10;
 iotadieresistonos.ss08 = -10;
 };
-Tau = {
-iotadieresis = -30;
-iotadieresis.ss08 = -20;
-iotadieresistonos = -60;
-iotadieresistonos.ss08 = -60;
-pi = -80;
-mu = -80;
-};
 Upsilon = {
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
 iotadieresis = -20;
 iotadieresis.ss08 = -20;
 iotadieresistonos = -10;
 iotadieresistonos.ss08 = -20;
+lambda = -50;
+xi = -70;
+zeta = -70;
 };
 Upsilondieresis = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis = 20;
+Zeta = -10;
 iotadieresis = -20;
 iotadieresistonos = -10;
+lambda = -50;
+xi = -70;
+zeta = -70;
 };
 Upsilondieresis.ss08 = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis.ss08 = 20;
+Zeta = -10;
 iotadieresis.ss08 = -20;
 iotadieresistonos.ss08 = -20;
+lambda = -50;
+xi = -70;
+zeta = -70;
 };
 Upsilontonos = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
+Zeta = -10;
 iotadieresis = -20;
 iotadieresis.ss08 = -20;
 iotadieresistonos = -10;
 iotadieresistonos.ss08 = -20;
+lambda = -50;
+xi = -70;
+zeta = -70;
 };
 Zeta = {
 iotadieresistonos = -10;
@@ -1402,6 +1486,7 @@ Upsilondieresis = 0;
 iotadieresistonos = -4;
 };
 iotadieresistonos.ss08 = {
+Upsilondieresis.ss08 = 0;
 iotadieresistonos.ss08 = -4;
 };
 "@MMK_L_A" = {
@@ -2294,20 +2379,85 @@ fraction = -30;
 };
 };
 "6C190511-B94A-4F5A-B519-D6E9DB0E7B93" = {
-Chi = {
-iotadieresistonos = -20;
-iotadieresistonos.ss08 = -20;
-};
-Gamma = {
-iotadieresis = 0;
-iotadieresis.ss08 = -10;
-iotadieresistonos = 40;
-iotadieresistonos.ss08 = 40;
+Tau = {
 pi = -50;
 mu = -50;
+iotadieresis = 0;
+iotadieresis.ss08 = -10;
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
+lambda = -60;
+theta = -80;
+zeta = -80;
+};
+Gamma = {
+pi = -50;
+mu = -50;
+iotadieresis = 0;
+iotadieresis.ss08 = -10;
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
+lambda = -60;
+theta = -80;
+zeta = -80;
+};
+tau = {
+alpha = -20;
+alphatonos = -20;
+omicron = -20;
+omicrontonos = -20;
+epsilon = -20;
+epsilontonos = -20;
+sigma = -20;
+sigmafinal = -20;
+omega = -20;
+omegatonos = -20;
+theta = -20;
+delta = -20;
+phi = -20;
+};
+omicron = {
+tau = -20;
+};
+omicrontonos = {
+tau = -20;
+};
+epsilon = {
+tau = -20;
+};
+epsilontonos = {
+tau = -20;
+};
+omega = {
+tau = -20;
+};
+omegatonos = {
+tau = -20;
+};
+beta = {
+tau = -20;
+};
+delta = {
+tau = -20;
+iotadieresistonos = -10;
+};
+theta = {
+tau = -20;
+};
+rho = {
+tau = -20;
+};
+phi = {
+tau = -20;
+};
+Chi = {
+Upsilondieresis = 0;
+Upsilondieresis.ss08 = 0;
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = -20;
 };
 Iotadieresis = {
-Iotadieresis = -6;
+Iotadieresis = 14;
 };
 Iotadieresis.ss08 = {
 Iotadieresis.ss08 = 34;
@@ -2316,33 +2466,52 @@ Kappa = {
 iotadieresistonos = -20;
 iotadieresistonos.ss08 = -20;
 };
-Tau = {
-iotadieresis = 0;
-iotadieresis.ss08 = -10;
-iotadieresistonos = 40;
-iotadieresistonos.ss08 = 40;
-pi = -50;
-mu = -50;
-};
 Upsilon = {
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
 iotadieresis = 20;
 iotadieresis.ss08 = -10;
 iotadieresistonos = 30;
 iotadieresistonos.ss08 = 10;
+lambda = -40;
+xi = -70;
+zeta = -70;
 };
 Upsilondieresis = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis = 20;
+Zeta = 10;
 iotadieresis = 20;
 iotadieresistonos = 30;
+lambda = -40;
+xi = -70;
+zeta = -70;
 };
 Upsilondieresis.ss08 = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis.ss08 = 20;
+Zeta = 10;
 iotadieresis.ss08 = -10;
 iotadieresistonos.ss08 = 10;
+lambda = -40;
+xi = -70;
+zeta = -70;
 };
 Upsilontonos = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
+Zeta = 10;
 iotadieresis = 20;
 iotadieresis.ss08 = -10;
 iotadieresistonos = 30;
 iotadieresistonos.ss08 = 10;
+lambda = -40;
+xi = -70;
+zeta = -70;
 };
 Zeta = {
 iotadieresistonos = -10;
@@ -2350,10 +2519,11 @@ iotadieresistonos.ss08 = -10;
 };
 iotadieresistonos = {
 Upsilondieresis = 0;
-iotadieresistonos = -4;
+iotadieresistonos = 16;
 };
 iotadieresistonos.ss08 = {
-iotadieresistonos.ss08 = -4;
+Upsilondieresis.ss08 = 0;
+iotadieresistonos.ss08 = 16;
 };
 "@MMK_L_A" = {
 "@MMK_R_H" = -15;
@@ -3271,17 +3441,82 @@ fraction = -30;
 };
 };
 "3507EE3D-0D92-4546-A145-3A991F0A2B71" = {
-Chi = {
-iotadieresistonos = 47;
-iotadieresistonos.ss08 = 37;
-};
-Gamma = {
+Tau = {
+pi = -40;
+mu = -40;
 iotadieresis = 0;
 iotadieresis.ss08 = 0;
 iotadieresistonos = 50;
 iotadieresistonos.ss08 = 50;
+lambda = -106;
+theta = -50;
+zeta = -60;
+};
+Gamma = {
 pi = -40;
 mu = -40;
+iotadieresis = 0;
+iotadieresis.ss08 = 0;
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
+lambda = -106;
+theta = -50;
+zeta = -60;
+};
+tau = {
+alpha = -12;
+alphatonos = -12;
+omicron = -12;
+omicrontonos = -12;
+epsilon = -12;
+epsilontonos = -12;
+sigma = -12;
+sigmafinal = -12;
+omega = -12;
+omegatonos = -12;
+theta = -12;
+delta = -12;
+phi = -12;
+};
+omicron = {
+tau = -12;
+};
+omicrontonos = {
+tau = -12;
+};
+epsilon = {
+tau = -12;
+};
+epsilontonos = {
+tau = -12;
+};
+omega = {
+tau = -12;
+};
+omegatonos = {
+tau = -12;
+};
+beta = {
+tau = -12;
+};
+delta = {
+tau = -12;
+iotadieresistonos = 10;
+};
+theta = {
+tau = -12;
+};
+rho = {
+tau = -12;
+};
+phi = {
+tau = -12;
+};
+Chi = {
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
+iotadieresistonos = 47;
+iotadieresistonos.ss08 = 37;
 };
 Iotadieresis = {
 Iotadieresis = 124;
@@ -3293,33 +3528,52 @@ Kappa = {
 iotadieresistonos = 37;
 iotadieresistonos.ss08 = 27;
 };
-Tau = {
-iotadieresis = 0;
-iotadieresis.ss08 = 0;
-iotadieresistonos = 50;
-iotadieresistonos.ss08 = 50;
-pi = -40;
-mu = -40;
-};
 Upsilon = {
+Upsilondieresis = 40;
+Upsilondieresis.ss08 = 40;
 iotadieresis = 20;
 iotadieresis.ss08 = 20;
 iotadieresistonos = 70;
 iotadieresistonos.ss08 = 60;
+lambda = -90;
+xi = -50;
+zeta = -40;
 };
 Upsilondieresis = {
+Chi = 20;
+Upsilon = 40;
+Upsilondieresis = 40;
+Zeta = -10;
 iotadieresis = 20;
 iotadieresistonos = 70;
+lambda = -90;
+xi = -50;
+zeta = -40;
 };
 Upsilondieresis.ss08 = {
+Chi = 20;
+Upsilon = 40;
+Upsilondieresis.ss08 = 40;
+Zeta = -10;
 iotadieresis.ss08 = 20;
 iotadieresistonos.ss08 = 60;
+lambda = -90;
+xi = -50;
+zeta = -40;
 };
 Upsilontonos = {
+Chi = 20;
+Upsilon = 40;
+Upsilondieresis = 40;
+Upsilondieresis.ss08 = 40;
+Zeta = -10;
 iotadieresis = 20;
 iotadieresis.ss08 = 20;
 iotadieresistonos = 70;
 iotadieresistonos.ss08 = 60;
+lambda = -90;
+xi = -50;
+zeta = -40;
 };
 Zeta = {
 iotadieresistonos = 20;
@@ -3330,6 +3584,7 @@ Upsilondieresis = 30;
 iotadieresistonos = 62;
 };
 iotadieresistonos.ss08 = {
+Upsilondieresis.ss08 = 20;
 iotadieresistonos.ss08 = 62;
 };
 "@MMK_L_A" = {

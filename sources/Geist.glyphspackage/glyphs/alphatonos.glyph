@@ -23,7 +23,7 @@ pos = (170,0);
 ref = tonos;
 }
 );
-width = 545;
+width = 557;
 },
 {
 anchors = (
