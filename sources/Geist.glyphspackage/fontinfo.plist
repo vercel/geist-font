@@ -532,6 +532,9 @@ sub Itilde by Itilde.ss05;
 sub I-cy by I-cy.ss05;
 sub Yi-cy by Yi-cy.ss05;
 sub Palochka-cy by Palochka-cy.ss05;
+sub Iota by Iota.ss05;
+sub Iotatonos by Iotatonos.ss05;
+sub Iotadieresis by Iotadieresis.ss05;
 ";
 labels = (
 {
@@ -666,6 +669,16 @@ sub dotbelowcomb by dotbelowcomb.ss08;
 sub dieresiscomb.narrow by dieresiscomb.narrow.ss08;
 sub dieresis by dieresis.ss08;
 sub dotaccent by dotaccent.ss08;
+sub Iotadieresis by Iotadieresis.ss08;
+sub Upsilondieresis by Upsilondieresis.ss08;
+sub iotadieresis by iotadieresis.ss08;
+sub upsilondieresis by upsilondieresis.ss08;
+sub iotadieresistonos by iotadieresistonos.ss08;
+sub upsilondieresistonos by upsilondieresistonos.ss08;
+sub dieresistonos by dieresistonos.ss08;
+sub anoteleia by anoteleia.ss08;
+sub questiongreek by questiongreek.ss08;
+sub Iotadieresis.ss05 by Iotadieresis.ss05.ss08;
 ";
 labels = (
 {
