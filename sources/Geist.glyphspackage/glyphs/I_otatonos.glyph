@@ -6,14 +6,14 @@ layers = (
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
 shapes = (
 {
-pos = (130,0);
+pos = (110,0);
 ref = Iota;
 },
 {
 ref = tonos;
 }
 );
-width = 400;
+width = 334;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -32,14 +32,14 @@ width = 400;
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
-pos = (130,0);
+pos = (180,0);
 ref = Iota;
 },
 {
 ref = tonos;
 }
 );
-width = 400;
+width = 500;
 }
 );
 unicode = 906;
