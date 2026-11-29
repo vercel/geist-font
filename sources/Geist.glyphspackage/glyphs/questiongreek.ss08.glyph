@@ -1,7 +1,5 @@
 {
 glyphname = questiongreek.ss08;
-kernLeft = colon;
-kernRight = colon;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
