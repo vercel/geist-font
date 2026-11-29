@@ -258,6 +258,11 @@ lookup locl_latn_4 {
 	sub iacute j' by jacute;
 	sub Iacute J' by Jacute;
 } locl_latn_4;
+
+script grek;
+lookup locl_grek_1 {
+	sub periodcentered by anoteleia;
+} locl_grek_1;
 ";
 tag = locl;
 },
@@ -1467,6 +1472,23 @@ kappa = {
 gamma = -80;
 nu = -80;
 };
+parenleft = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+quotedbl = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+quotesingle = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+slash = {
+iotadieresistonos = -40;
+iotadieresis = -40;
+iotadieresistonos.ss08 = -40;
+};
 "@MMK_L_A" = {
 "@MMK_R_H" = -5;
 "@MMK_R_J" = -18;
@@ -2277,9 +2299,13 @@ F = {
 "softsign-cy" = 0;
 };
 braceleft = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
 "@MMK_R_T" = -6;
 };
 bracketleft = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
 "@MMK_R_T" = 20;
 "@MMK_R_j" = 30;
 };
@@ -2462,6 +2488,23 @@ iotadieresistonos.ss08 = 16;
 kappa = {
 gamma = -70;
 nu = -70;
+};
+parenleft = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+quotedbl = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+quotesingle = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+slash = {
+iotadieresistonos = -30;
+iotadieresis = -30;
+iotadieresistonos.ss08 = -30;
 };
 "@MMK_L_A" = {
 "@MMK_R_H" = -15;
@@ -3290,9 +3333,13 @@ F = {
 "softsign-cy" = 0;
 };
 braceleft = {
+iotadieresistonos = 15;
+iotadieresistonos.ss08 = 15;
 "@MMK_R_T" = 10;
 };
 bracketleft = {
+iotadieresistonos = 15;
+iotadieresistonos.ss08 = 15;
 "@MMK_R_T" = 20;
 "@MMK_R_j" = 30;
 };
@@ -3475,6 +3522,23 @@ iotadieresistonos.ss08 = 62;
 kappa = {
 gamma = -40;
 nu = -40;
+};
+parenleft = {
+iotadieresistonos = 40;
+iotadieresistonos.ss08 = 20;
+};
+quotedbl = {
+iotadieresistonos = 20;
+iotadieresistonos.ss08 = 20;
+};
+quotesingle = {
+iotadieresistonos = 20;
+iotadieresistonos.ss08 = 20;
+};
+slash = {
+iotadieresistonos = 20;
+iotadieresis = -30;
+iotadieresistonos.ss08 = 0;
 };
 "@MMK_L_A" = {
 "@MMK_R_H" = -19;
@@ -4307,9 +4371,13 @@ R = {
 "softsign-cy" = 0;
 };
 braceleft = {
+iotadieresistonos = 65;
+iotadieresistonos.ss08 = 65;
 "@MMK_R_T" = 20;
 };
 bracketleft = {
+iotadieresistonos = 65;
+iotadieresistonos.ss08 = 65;
 "@MMK_R_T" = 20;
 "@MMK_R_j" = 30;
 };

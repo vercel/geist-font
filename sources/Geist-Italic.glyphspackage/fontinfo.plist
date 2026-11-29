@@ -258,6 +258,11 @@ lookup locl_latn_4 {
 	sub iacute j' by jacute;
 	sub Iacute J' by Jacute;
 } locl_latn_4;
+
+script grek;
+lookup locl_grek_1 {
+	sub periodcentered by anoteleia;
+} locl_grek_1;
 ";
 tag = locl;
 },
@@ -1491,6 +1496,28 @@ iotadieresistonos.ss08 = {
 Upsilondieresis.ss08 = 0;
 iotadieresistonos.ss08 = -4;
 };
+parenleft = {
+iotadieresistonos = 0;
+};
+quoteleft = {
+iotadieresistonos = 0;
+};
+quotedblleft = {
+iotadieresistonos = 0;
+};
+quotedbl = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+quotesingle = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+slash = {
+iotadieresistonos = -40;
+iotadieresis = -40;
+iotadieresistonos.ss08 = -40;
+};
 "@MMK_L_A" = {
 "@MMK_R_H" = -5;
 "@MMK_R_J" = -18;
@@ -2339,9 +2366,13 @@ F = {
 "softsign-cy" = 0;
 };
 braceleft = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
 "@MMK_R_T" = -6;
 };
 bracketleft = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
 "@MMK_R_T" = 20;
 "@MMK_R_j" = 30;
 };
@@ -2528,6 +2559,28 @@ iotadieresistonos = 16;
 iotadieresistonos.ss08 = {
 Upsilondieresis.ss08 = 0;
 iotadieresistonos.ss08 = 16;
+};
+parenleft = {
+iotadieresistonos = 0;
+};
+quoteleft = {
+iotadieresistonos = 0;
+};
+quotedblleft = {
+iotadieresistonos = 0;
+};
+quotedbl = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+quotesingle = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+slash = {
+iotadieresistonos = -30;
+iotadieresis = -30;
+iotadieresistonos.ss08 = -30;
 };
 "@MMK_L_A" = {
 "@MMK_R_H" = -15;
@@ -3403,9 +3456,13 @@ F = {
 "softsign-cy" = 0;
 };
 braceleft = {
+iotadieresistonos = 15;
+iotadieresistonos.ss08 = 15;
 "@MMK_R_T" = 10;
 };
 bracketleft = {
+iotadieresistonos = 15;
+iotadieresistonos.ss08 = 15;
 "@MMK_R_T" = 20;
 "@MMK_R_j" = 30;
 };
@@ -3592,6 +3649,28 @@ iotadieresistonos = 62;
 iotadieresistonos.ss08 = {
 Upsilondieresis.ss08 = 20;
 iotadieresistonos.ss08 = 62;
+};
+parenleft = {
+iotadieresistonos = 20;
+};
+quoteleft = {
+iotadieresistonos = 10;
+};
+quotedblleft = {
+iotadieresistonos = 10;
+};
+quotedbl = {
+iotadieresistonos = 25;
+iotadieresistonos.ss08 = 25;
+};
+quotesingle = {
+iotadieresistonos = 30;
+iotadieresistonos.ss08 = 30;
+};
+slash = {
+iotadieresistonos = 15;
+iotadieresis = -40;
+iotadieresistonos.ss08 = 0;
 };
 "@MMK_L_A" = {
 "@MMK_R_H" = -19;
@@ -4468,9 +4547,13 @@ F = {
 "softsign-cy" = 0;
 };
 braceleft = {
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
 "@MMK_R_T" = 20;
 };
 bracketleft = {
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
 "@MMK_R_T" = 20;
 "@MMK_R_j" = 30;
 };
