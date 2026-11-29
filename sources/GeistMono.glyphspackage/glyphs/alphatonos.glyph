@@ -28,11 +28,11 @@ width = 600;
 anchors = (
 {
 name = bottom;
-pos = (283,0);
+pos = (284,0);
 },
 {
 name = top;
-pos = (283,530);
+pos = (284,530);
 }
 );
 layerId = "574EE4B9-5C1A-4E7E-9985-C08FACB65BD8";
@@ -41,7 +41,7 @@ shapes = (
 ref = alpha;
 },
 {
-pos = (-17,0);
+pos = (-16,0);
 ref = tonos;
 }
 );
@@ -51,11 +51,11 @@ width = 600;
 anchors = (
 {
 name = bottom;
-pos = (265,0);
+pos = (267,0);
 },
 {
 name = top;
-pos = (265,540);
+pos = (267,540);
 }
 );
 layerId = "58B1DC7A-69F8-4375-AD2E-AC5103CCF536";
@@ -64,7 +64,7 @@ shapes = (
 ref = alpha;
 },
 {
-pos = (-35,0);
+pos = (-33,0);
 ref = tonos;
 }
 );

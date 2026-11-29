@@ -1,0 +1,90 @@
+{
+glyphname = Theta;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (244,0);
+},
+{
+name = top;
+pos = (395,710);
+}
+);
+layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
+shapes = (
+{
+closed = 1;
+nodes = (
+(441,340,l),
+(447,370,l),
+(197,370,l),
+(191,340,l)
+);
+},
+{
+ref = O;
+}
+);
+width = 600;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (244,0);
+},
+{
+name = top;
+pos = (395,710);
+}
+);
+layerId = "574EE4B9-5C1A-4E7E-9985-C08FACB65BD8";
+shapes = (
+{
+closed = 1;
+nodes = (
+(410,313,l),
+(428,397,l),
+(228,397,l),
+(210,313,l)
+);
+},
+{
+ref = O;
+}
+);
+width = 600;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (244,0);
+},
+{
+name = top;
+pos = (395,710);
+}
+);
+layerId = "58B1DC7A-69F8-4375-AD2E-AC5103CCF536";
+shapes = (
+{
+closed = 1;
+nodes = (
+(365,290,l),
+(393,420,l),
+(273,420,l),
+(245,290,l)
+);
+},
+{
+ref = O;
+}
+);
+width = 600;
+}
+);
+unicode = 920;
+}
