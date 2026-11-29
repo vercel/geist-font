@@ -1329,6 +1329,9 @@ lambda = -30;
 theta = -80;
 xi = -50;
 zeta = -40;
+gamma = -50;
+nu = -50;
+chi = -80;
 };
 Gamma = {
 pi = -80;
@@ -1341,6 +1344,9 @@ lambda = -30;
 theta = -80;
 xi = -50;
 zeta = -40;
+gamma = -50;
+nu = -50;
+chi = -80;
 };
 tau = {
 alpha = -20;
@@ -2346,6 +2352,9 @@ lambda = -20;
 theta = -60;
 xi = -50;
 zeta = -40;
+gamma = -50;
+nu = -50;
+chi = -60;
 };
 Gamma = {
 pi = -50;
@@ -2358,6 +2367,9 @@ lambda = -20;
 theta = -60;
 xi = -50;
 zeta = -40;
+gamma = -50;
+nu = -50;
+chi = -60;
 };
 tau = {
 alpha = -20;
@@ -3380,6 +3392,9 @@ lambda = -76;
 theta = -30;
 xi = -40;
 zeta = -30;
+gamma = 0;
+nu = 0;
+chi = -30;
 };
 Gamma = {
 pi = -40;
@@ -3392,6 +3407,9 @@ lambda = -76;
 theta = -30;
 xi = -40;
 zeta = -30;
+gamma = 0;
+nu = 0;
+chi = -30;
 };
 tau = {
 alpha = -12;
