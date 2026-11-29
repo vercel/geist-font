@@ -241,6 +241,11 @@ lookup locl_latn_3 {
 	sub iacute j' by jacute;
 	sub Iacute J' by Jacute;
 } locl_latn_3;
+
+script grek;
+lookup locl_grek_1 {
+	sub periodcentered by anoteleia;
+} locl_grek_1;
 ";
 tag = locl;
 },
