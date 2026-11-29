@@ -1,0 +1,44 @@
+{
+glyphname = Iotatonos.ss05;
+layers = (
+{
+layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
+shapes = (
+{
+pos = (130,0);
+ref = I.ss05;
+},
+{
+ref = tonos;
+}
+);
+width = 450;
+},
+{
+layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
+shapes = (
+{
+pos = (140,0);
+ref = I.ss05;
+},
+{
+ref = tonos;
+}
+);
+width = 567;
+},
+{
+layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
+shapes = (
+{
+pos = (190,0);
+ref = I.ss05;
+},
+{
+ref = tonos;
+}
+);
+width = 693;
+}
+);
+}

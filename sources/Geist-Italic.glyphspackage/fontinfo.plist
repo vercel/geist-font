@@ -10,7 +10,7 @@ tag = wght;
 classes = (
 {
 automatic = 1;
-code = "A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adieresis Adotbelow Agrave Ahookabove Amacron Aogonek Aring Atilde AE B C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron Dcroat Eth E Eacute Ecaron Ecircumflex Ecircumflexacute Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edieresis Edotaccent Edotbelow Egrave Ehookabove Emacron Eogonek Etilde Schwa F G Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent Gmacron Gstroke H Hbar Hcircumflex I IJ Iacute Icircumflex Idieresis Idotaccent Idotbelow Igrave Ihookabove Imacron Iogonek Itilde J Jacute Jcircumflex K Kcaron Kcommaaccent L Lacute Lcaron Lcommaaccent Lslash M N Nacute Ncaron Ncommaaccent Ntilde Eng O Oacute Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odieresis Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Omacron Oslash Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent S Sacute Scaron Scedilla Scircumflex Scommaaccent Germandbls T Tbar Tcaron Tcedilla Tcommaaccent U Uacute Ubreve Ucircumflex Udieresis Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Umacron Uogonek Uring Utilde V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotbelow Ygrave Yhookabove Ytilde Z Zacute Zcaron Zdotaccent Saltillo Lcommaaccent.loclMAH Ncommaaccent.loclMAH R.ss04 Racute.ss04 Rcaron.ss04 Rcommaaccent.ss04 I.ss05 Iacute.ss05 Icircumflex.ss05 Idieresis.ss05 Idotaccent.ss05 Idotbelow.ss05 Igrave.ss05 Imacron.ss05 Iogonek.ss05 Itilde.ss05 G.ss06 Gbreve.ss06 Gcircumflex.ss06 Gcommaaccent.ss06 Gdotaccent.ss06 Gmacron.ss06 Abrevedotbelow.ss08 Adieresis.ss08 Adotbelow.ss08 Cdotaccent.ss08 Ecircumflexdotbelow.ss08 Edieresis.ss08 Edotaccent.ss08 Edotbelow.ss08 Gdotaccent.ss08 Idieresis.ss08 Idotaccent.ss08 Idotbelow.ss08 Ocircumflexdotbelow.ss08 Odieresis.ss08 Ohorndotbelow.ss08 Udieresis.ss08 Udotbelow.ss08 Uhorndotbelow.ss08 Wdieresis.ss08 Ydieresis.ss08 Ydotbelow.ss08 Zdotaccent.ss08 Idieresis.ss05.ss08 Idotaccent.ss05.ss08 Idotbelow.ss05.ss08 Gdotaccent.ss06.ss08 A_I.dlig U_I.dlig A-cy Be-cy Ve-cy Ge-cy Gje-cy Geupturn-cy Gestroke-cy De-cy Ie-cy Iegrave-cy Io-cy Zhe-cy Ze-cy Ii-cy Iishort-cy Iigrave-cy Ka-cy Kje-cy El-cy Em-cy En-cy O-cy Pe-cy Er-cy Es-cy Te-cy U-cy Ushort-cy Ef-cy Ha-cy Tse-cy Che-cy Sha-cy Shcha-cy Dzhe-cy Softsign-cy Yeru-cy Hardsign-cy Lje-cy Nje-cy Dze-cy E-cy Ereversed-cy I-cy Yi-cy Je-cy Tshe-cy Yu-cy Ya-cy Dje-cy Yat-cy Yusbig-cy Fita-cy Izhitsa-cy Zhedescender-cy Kadescender-cy Endescender-cy Ustraight-cy Ustraightstroke-cy Hadescender-cy Chedescender-cy Shha-cy Palochka-cy Schwa-cy Imacron-cy Obarred-cy Umacron-cy I-cy.ss05 Yi-cy.ss05 Palochka-cy.ss05 Io-cy.ss08 Yi-cy.ss08 Yi-cy.ss05.ss08 Lambda Omega";
+code = "A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adieresis Adotbelow Agrave Ahookabove Amacron Aogonek Aring Atilde AE B C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron Dcroat Eth E Eacute Ecaron Ecircumflex Ecircumflexacute Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edieresis Edotaccent Edotbelow Egrave Ehookabove Emacron Eogonek Etilde Schwa F G Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent Gmacron Gstroke H Hbar Hcircumflex I IJ Iacute Icircumflex Idieresis Idotaccent Idotbelow Igrave Ihookabove Imacron Iogonek Itilde J Jacute Jcircumflex K Kcaron Kcommaaccent L Lacute Lcaron Lcommaaccent Lslash M N Nacute Ncaron Ncommaaccent Ntilde Eng O Oacute Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odieresis Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Omacron Oslash Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent S Sacute Scaron Scedilla Scircumflex Scommaaccent Germandbls T Tbar Tcaron Tcedilla Tcommaaccent U Uacute Ubreve Ucircumflex Udieresis Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Umacron Uogonek Uring Utilde V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotbelow Ygrave Yhookabove Ytilde Z Zacute Zcaron Zdotaccent Saltillo Lcommaaccent.loclMAH Ncommaaccent.loclMAH R.ss04 Racute.ss04 Rcaron.ss04 Rcommaaccent.ss04 I.ss05 Iacute.ss05 Icircumflex.ss05 Idieresis.ss05 Idotaccent.ss05 Idotbelow.ss05 Igrave.ss05 Imacron.ss05 Iogonek.ss05 Itilde.ss05 G.ss06 Gbreve.ss06 Gcircumflex.ss06 Gcommaaccent.ss06 Gdotaccent.ss06 Gmacron.ss06 Abrevedotbelow.ss08 Adieresis.ss08 Adotbelow.ss08 Cdotaccent.ss08 Ecircumflexdotbelow.ss08 Edieresis.ss08 Edotaccent.ss08 Edotbelow.ss08 Gdotaccent.ss08 Idieresis.ss08 Idotaccent.ss08 Idotbelow.ss08 Ocircumflexdotbelow.ss08 Odieresis.ss08 Ohorndotbelow.ss08 Udieresis.ss08 Udotbelow.ss08 Uhorndotbelow.ss08 Wdieresis.ss08 Ydieresis.ss08 Ydotbelow.ss08 Zdotaccent.ss08 Idieresis.ss05.ss08 Idotaccent.ss05.ss08 Idotbelow.ss05.ss08 Gdotaccent.ss06.ss08 A_I.dlig U_I.dlig A-cy Be-cy Ve-cy Ge-cy Gje-cy Geupturn-cy Gestroke-cy De-cy Ie-cy Iegrave-cy Io-cy Zhe-cy Ze-cy Ii-cy Iishort-cy Iigrave-cy Ka-cy Kje-cy El-cy Em-cy En-cy O-cy Pe-cy Er-cy Es-cy Te-cy U-cy Ushort-cy Ef-cy Ha-cy Tse-cy Che-cy Sha-cy Shcha-cy Dzhe-cy Softsign-cy Yeru-cy Hardsign-cy Lje-cy Nje-cy Dze-cy E-cy Ereversed-cy I-cy Yi-cy Je-cy Tshe-cy Yu-cy Ya-cy Dje-cy Yat-cy Yusbig-cy Fita-cy Izhitsa-cy Zhedescender-cy Kadescender-cy Endescender-cy Ustraight-cy Ustraightstroke-cy Hadescender-cy Chedescender-cy Shha-cy Palochka-cy Schwa-cy Imacron-cy Obarred-cy Umacron-cy I-cy.ss05 Yi-cy.ss05 Palochka-cy.ss05 Io-cy.ss08 Yi-cy.ss08 Yi-cy.ss05.ss08 Lambda Omega Alpha Beta Gamma Epsilon Zeta Eta Iota Kappa Mu Nu Omicron Pi Rho Tau Upsilon Phi Chi Delta Theta Xi Sigma Psi Alphatonos Epsilontonos Etatonos Iotatonos Omicrontonos Upsilontonos Omegatonos Iotadieresis Iotadieresis.ss08 Upsilondieresis Upsilondieresis.ss08 Iota.ss05 Iotatonos.ss05 Iotadieresis.ss05 Iotadieresis.ss05.ss08 KaiSymbol";
 name = Uppercase;
 },
 {
@@ -31,7 +31,7 @@ name = Numbers;
 },
 {
 automatic = 1;
-code = "A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adieresis Adotbelow Agrave Ahookabove Amacron Aogonek Aring Atilde AE B C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron Dcroat Eth E Eacute Ecaron Ecircumflex Ecircumflexacute Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edieresis Edotaccent Edotbelow Egrave Ehookabove Emacron Eogonek Etilde Schwa F G Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent Gmacron Gstroke H Hbar Hcircumflex I IJ Iacute Icircumflex Idieresis Idotaccent Idotbelow Igrave Ihookabove Imacron Iogonek Itilde J Jacute Jcircumflex K Kcaron Kcommaaccent L Lacute Lcaron Lcommaaccent Lslash M N Nacute Ncaron Ncommaaccent Ntilde Eng O Oacute Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odieresis Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Omacron Oslash Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent S Sacute Scaron Scedilla Scircumflex Scommaaccent Germandbls T Tbar Tcaron Tcedilla Tcommaaccent U Uacute Ubreve Ucircumflex Udieresis Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Umacron Uogonek Uring Utilde V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotbelow Ygrave Yhookabove Ytilde Z Zacute Zcaron Zdotaccent Saltillo Lcommaaccent.loclMAH Ncommaaccent.loclMAH R.ss04 Racute.ss04 Rcaron.ss04 Rcommaaccent.ss04 I.ss05 Iacute.ss05 Icircumflex.ss05 Idieresis.ss05 Idotaccent.ss05 Idotbelow.ss05 Igrave.ss05 Imacron.ss05 Iogonek.ss05 Itilde.ss05 G.ss06 Gbreve.ss06 Gcircumflex.ss06 Gcommaaccent.ss06 Gdotaccent.ss06 Gmacron.ss06 Abrevedotbelow.ss08 Adieresis.ss08 Adotbelow.ss08 Cdotaccent.ss08 Ecircumflexdotbelow.ss08 Edieresis.ss08 Edotaccent.ss08 Edotbelow.ss08 Gdotaccent.ss08 Idieresis.ss08 Idotaccent.ss08 Idotbelow.ss08 Ocircumflexdotbelow.ss08 Odieresis.ss08 Ohorndotbelow.ss08 Udieresis.ss08 Udotbelow.ss08 Uhorndotbelow.ss08 Wdieresis.ss08 Ydieresis.ss08 Ydotbelow.ss08 Zdotaccent.ss08 Idieresis.ss05.ss08 Idotaccent.ss05.ss08 Idotbelow.ss05.ss08 Gdotaccent.ss06.ss08 A_I.dlig U_I.dlig a aacute abreve abreveacute abrevedotbelow abrevegrave abrevehookabove abrevetilde acaron acircumflex acircumflexacute acircumflexdotbelow acircumflexgrave acircumflexhookabove acircumflextilde adieresis adotbelow agrave ahookabove amacron aogonek aring atilde ae b c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron dcroat eth e eacute ecaron ecircumflex ecircumflexacute ecircumflexdotbelow ecircumflexgrave ecircumflexhookabove ecircumflextilde edieresis edotaccent edotbelow egrave ehookabove emacron eogonek etilde schwa f g gbreve gcaron gcircumflex gcommaaccent gdotaccent gmacron gstroke h hbar hcircumflex i idotless iacute icircumflex idieresis idotaccent idotbelow igrave ihookabove imacron iogonek itilde ij j jdotless jacute jcircumflex k kcaron kcommaaccent l lacute lcaron lcommaaccent lslash m n nacute ncaron ncommaaccent ntilde eng o oacute ocircumflex ocircumflexacute ocircumflexdotbelow ocircumflexgrave ocircumflexhookabove ocircumflextilde odieresis odotbelow ograve ohookabove ohorn ohornacute ohorndotbelow ohorngrave ohornhookabove ohorntilde ohungarumlaut omacron oslash otilde oe p thorn q r racute rcaron rcommaaccent s sacute scaron scedilla scircumflex scommaaccent germandbls t tbar tcaron tcedilla tcommaaccent u uacute ubreve ucircumflex udieresis udotbelow ugrave uhookabove uhorn uhornacute uhorndotbelow uhorngrave uhornhookabove uhorntilde uhungarumlaut umacron uogonek uring utilde v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ydieresis ydotbelow ygrave yhookabove ytilde z zacute zcaron zdotaccent saltillo lcommaaccent.loclMAH ncommaaccent.loclMAH a.ss01 aacute.ss01 abreve.ss01 abreveacute.ss01 abrevedotbelow.ss01 abrevegrave.ss01 abrevetilde.ss01 acaron.ss01 acircumflex.ss01 acircumflexacute.ss01 acircumflexdotbelow.ss01 acircumflexgrave.ss01 acircumflextilde.ss01 adieresis.ss01 adotbelow.ss01 agrave.ss01 amacron.ss01 aogonek.ss01 aring.ss01 atilde.ss01 a.ss02 aacute.ss02 abreve.ss02 abreveacute.ss02 abrevedotbelow.ss02 abrevegrave.ss02 abrevetilde.ss02 acaron.ss02 acircumflex.ss02 acircumflexacute.ss02 acircumflexdotbelow.ss02 acircumflexgrave.ss02 acircumflextilde.ss02 adieresis.ss02 adotbelow.ss02 agrave.ss02 amacron.ss02 aogonek.ss02 aring.ss02 atilde.ss02 l.ss03 lacute.ss03 lcaron.ss03 lcommaaccent.ss03 lslash.ss03 abrevedotbelow.ss08 acircumflexdotbelow.ss08 adieresis.ss08 adotbelow.ss08 cdotaccent.ss08 ecircumflexdotbelow.ss08 edieresis.ss08 edotaccent.ss08 edotbelow.ss08 gdotaccent.ss08 i.ss08 idieresis.ss08 idotaccent.ss08 idotbelow.ss08 iogonek.ss08 ij.ss08 j.ss08 ocircumflexdotbelow.ss08 odieresis.ss08 ohorndotbelow.ss08 udieresis.ss08 udotbelow.ss08 uhorndotbelow.ss08 wdieresis.ss08 ydieresis.ss08 ydotbelow.ss08 zdotaccent.ss08 abrevedotbelow.ss01.ss08 acircumflexdotbelow.ss01.ss08 adieresis.ss01.ss08 adotbelow.ss01.ss08 abrevedotbelow.ss02.ss08 acircumflexdotbelow.ss02.ss08 adieresis.ss02.ss08 adotbelow.ss02.ss08 f_f.liga fi fl t_t.liga ordfeminine ordmasculine A-cy Be-cy Ve-cy Ge-cy Gje-cy Geupturn-cy Gestroke-cy De-cy Ie-cy Iegrave-cy Io-cy Zhe-cy Ze-cy Ii-cy Iishort-cy Iigrave-cy Ka-cy Kje-cy El-cy Em-cy En-cy O-cy Pe-cy Er-cy Es-cy Te-cy U-cy Ushort-cy Ef-cy Ha-cy Tse-cy Che-cy Sha-cy Shcha-cy Dzhe-cy Softsign-cy Yeru-cy Hardsign-cy Lje-cy Nje-cy Dze-cy E-cy Ereversed-cy I-cy Yi-cy Je-cy Tshe-cy Yu-cy Ya-cy Dje-cy Yat-cy Yusbig-cy Fita-cy Izhitsa-cy Zhedescender-cy Kadescender-cy Endescender-cy Ustraight-cy Ustraightstroke-cy Hadescender-cy Chedescender-cy Shha-cy Palochka-cy Schwa-cy Imacron-cy Obarred-cy Umacron-cy I-cy.ss05 Yi-cy.ss05 Palochka-cy.ss05 Io-cy.ss08 Yi-cy.ss08 Yi-cy.ss05.ss08 a-cy be-cy ve-cy ge-cy gje-cy geupturn-cy gestroke-cy de-cy ie-cy iegrave-cy io-cy zhe-cy ze-cy ii-cy iishort-cy iigrave-cy ka-cy kje-cy el-cy em-cy en-cy o-cy pe-cy er-cy es-cy te-cy u-cy ushort-cy ef-cy ha-cy tse-cy che-cy sha-cy shcha-cy dzhe-cy softsign-cy yeru-cy hardsign-cy lje-cy nje-cy dze-cy e-cy ereversed-cy i-cy yi-cy je-cy tshe-cy yu-cy ya-cy dje-cy yat-cy yusbig-cy fita-cy izhitsa-cy zhedescender-cy kadescender-cy endescender-cy ustraight-cy ustraightstroke-cy hadescender-cy chedescender-cy shha-cy palochka-cy schwa-cy imacron-cy obarred-cy umacron-cy a-cy.ss01 a-cy.ss02 io-cy.ss08 i-cy.ss08 yi-cy.ss08 je-cy.ss08 Lambda Omega lambda mu pi";
+code = "A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adieresis Adotbelow Agrave Ahookabove Amacron Aogonek Aring Atilde AE B C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron Dcroat Eth E Eacute Ecaron Ecircumflex Ecircumflexacute Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edieresis Edotaccent Edotbelow Egrave Ehookabove Emacron Eogonek Etilde Schwa F G Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent Gmacron Gstroke H Hbar Hcircumflex I IJ Iacute Icircumflex Idieresis Idotaccent Idotbelow Igrave Ihookabove Imacron Iogonek Itilde J Jacute Jcircumflex K Kcaron Kcommaaccent L Lacute Lcaron Lcommaaccent Lslash M N Nacute Ncaron Ncommaaccent Ntilde Eng O Oacute Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odieresis Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Omacron Oslash Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent S Sacute Scaron Scedilla Scircumflex Scommaaccent Germandbls T Tbar Tcaron Tcedilla Tcommaaccent U Uacute Ubreve Ucircumflex Udieresis Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Umacron Uogonek Uring Utilde V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotbelow Ygrave Yhookabove Ytilde Z Zacute Zcaron Zdotaccent Saltillo Lcommaaccent.loclMAH Ncommaaccent.loclMAH R.ss04 Racute.ss04 Rcaron.ss04 Rcommaaccent.ss04 I.ss05 Iacute.ss05 Icircumflex.ss05 Idieresis.ss05 Idotaccent.ss05 Idotbelow.ss05 Igrave.ss05 Imacron.ss05 Iogonek.ss05 Itilde.ss05 G.ss06 Gbreve.ss06 Gcircumflex.ss06 Gcommaaccent.ss06 Gdotaccent.ss06 Gmacron.ss06 Abrevedotbelow.ss08 Adieresis.ss08 Adotbelow.ss08 Cdotaccent.ss08 Ecircumflexdotbelow.ss08 Edieresis.ss08 Edotaccent.ss08 Edotbelow.ss08 Gdotaccent.ss08 Idieresis.ss08 Idotaccent.ss08 Idotbelow.ss08 Ocircumflexdotbelow.ss08 Odieresis.ss08 Ohorndotbelow.ss08 Udieresis.ss08 Udotbelow.ss08 Uhorndotbelow.ss08 Wdieresis.ss08 Ydieresis.ss08 Ydotbelow.ss08 Zdotaccent.ss08 Idieresis.ss05.ss08 Idotaccent.ss05.ss08 Idotbelow.ss05.ss08 Gdotaccent.ss06.ss08 A_I.dlig U_I.dlig a aacute abreve abreveacute abrevedotbelow abrevegrave abrevehookabove abrevetilde acaron acircumflex acircumflexacute acircumflexdotbelow acircumflexgrave acircumflexhookabove acircumflextilde adieresis adotbelow agrave ahookabove amacron aogonek aring atilde ae b c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron dcroat eth e eacute ecaron ecircumflex ecircumflexacute ecircumflexdotbelow ecircumflexgrave ecircumflexhookabove ecircumflextilde edieresis edotaccent edotbelow egrave ehookabove emacron eogonek etilde schwa f g gbreve gcaron gcircumflex gcommaaccent gdotaccent gmacron gstroke h hbar hcircumflex i idotless iacute icircumflex idieresis idotaccent idotbelow igrave ihookabove imacron iogonek itilde ij j jdotless jacute jcircumflex k kcaron kcommaaccent l lacute lcaron lcommaaccent lslash m n nacute ncaron ncommaaccent ntilde eng o oacute ocircumflex ocircumflexacute ocircumflexdotbelow ocircumflexgrave ocircumflexhookabove ocircumflextilde odieresis odotbelow ograve ohookabove ohorn ohornacute ohorndotbelow ohorngrave ohornhookabove ohorntilde ohungarumlaut omacron oslash otilde oe p thorn q r racute rcaron rcommaaccent s sacute scaron scedilla scircumflex scommaaccent germandbls t tbar tcaron tcedilla tcommaaccent u uacute ubreve ucircumflex udieresis udotbelow ugrave uhookabove uhorn uhornacute uhorndotbelow uhorngrave uhornhookabove uhorntilde uhungarumlaut umacron uogonek uring utilde v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ydieresis ydotbelow ygrave yhookabove ytilde z zacute zcaron zdotaccent saltillo lcommaaccent.loclMAH ncommaaccent.loclMAH a.ss01 aacute.ss01 abreve.ss01 abreveacute.ss01 abrevedotbelow.ss01 abrevegrave.ss01 abrevetilde.ss01 acaron.ss01 acircumflex.ss01 acircumflexacute.ss01 acircumflexdotbelow.ss01 acircumflexgrave.ss01 acircumflextilde.ss01 adieresis.ss01 adotbelow.ss01 agrave.ss01 amacron.ss01 aogonek.ss01 aring.ss01 atilde.ss01 a.ss02 aacute.ss02 abreve.ss02 abreveacute.ss02 abrevedotbelow.ss02 abrevegrave.ss02 abrevetilde.ss02 acaron.ss02 acircumflex.ss02 acircumflexacute.ss02 acircumflexdotbelow.ss02 acircumflexgrave.ss02 acircumflextilde.ss02 adieresis.ss02 adotbelow.ss02 agrave.ss02 amacron.ss02 aogonek.ss02 aring.ss02 atilde.ss02 l.ss03 lacute.ss03 lcaron.ss03 lcommaaccent.ss03 lslash.ss03 abrevedotbelow.ss08 acircumflexdotbelow.ss08 adieresis.ss08 adotbelow.ss08 cdotaccent.ss08 ecircumflexdotbelow.ss08 edieresis.ss08 edotaccent.ss08 edotbelow.ss08 gdotaccent.ss08 i.ss08 idieresis.ss08 idotaccent.ss08 idotbelow.ss08 iogonek.ss08 ij.ss08 j.ss08 ocircumflexdotbelow.ss08 odieresis.ss08 ohorndotbelow.ss08 udieresis.ss08 udotbelow.ss08 uhorndotbelow.ss08 wdieresis.ss08 ydieresis.ss08 ydotbelow.ss08 zdotaccent.ss08 abrevedotbelow.ss01.ss08 acircumflexdotbelow.ss01.ss08 adieresis.ss01.ss08 adotbelow.ss01.ss08 abrevedotbelow.ss02.ss08 acircumflexdotbelow.ss02.ss08 adieresis.ss02.ss08 adotbelow.ss02.ss08 f_f.liga fi fl t_t.liga ordfeminine ordmasculine A-cy Be-cy Ve-cy Ge-cy Gje-cy Geupturn-cy Gestroke-cy De-cy Ie-cy Iegrave-cy Io-cy Zhe-cy Ze-cy Ii-cy Iishort-cy Iigrave-cy Ka-cy Kje-cy El-cy Em-cy En-cy O-cy Pe-cy Er-cy Es-cy Te-cy U-cy Ushort-cy Ef-cy Ha-cy Tse-cy Che-cy Sha-cy Shcha-cy Dzhe-cy Softsign-cy Yeru-cy Hardsign-cy Lje-cy Nje-cy Dze-cy E-cy Ereversed-cy I-cy Yi-cy Je-cy Tshe-cy Yu-cy Ya-cy Dje-cy Yat-cy Yusbig-cy Fita-cy Izhitsa-cy Zhedescender-cy Kadescender-cy Endescender-cy Ustraight-cy Ustraightstroke-cy Hadescender-cy Chedescender-cy Shha-cy Palochka-cy Schwa-cy Imacron-cy Obarred-cy Umacron-cy I-cy.ss05 Yi-cy.ss05 Palochka-cy.ss05 Io-cy.ss08 Yi-cy.ss08 Yi-cy.ss05.ss08 a-cy be-cy ve-cy ge-cy gje-cy geupturn-cy gestroke-cy de-cy ie-cy iegrave-cy io-cy zhe-cy ze-cy ii-cy iishort-cy iigrave-cy ka-cy kje-cy el-cy em-cy en-cy o-cy pe-cy er-cy es-cy te-cy u-cy ushort-cy ef-cy ha-cy tse-cy che-cy sha-cy shcha-cy dzhe-cy softsign-cy yeru-cy hardsign-cy lje-cy nje-cy dze-cy e-cy ereversed-cy i-cy yi-cy je-cy tshe-cy yu-cy ya-cy dje-cy yat-cy yusbig-cy fita-cy izhitsa-cy zhedescender-cy kadescender-cy endescender-cy ustraight-cy ustraightstroke-cy hadescender-cy chedescender-cy shha-cy palochka-cy schwa-cy imacron-cy obarred-cy umacron-cy a-cy.ss01 a-cy.ss02 io-cy.ss08 i-cy.ss08 yi-cy.ss08 je-cy.ss08 Lambda Omega lambda mu pi Alpha Beta Gamma Epsilon Zeta Eta Iota Kappa Mu Nu Omicron Pi Rho Tau Upsilon Phi Chi Delta Theta Xi Sigma Psi alpha beta gamma delta theta epsilon zeta eta iota kappa nu xi omicron rho sigmafinal sigma tau upsilon phi chi psi omega alphatonos epsilontonos etatonos iotatonos omicrontonos upsilontonos omegatonos iotadieresis upsilondieresis iotadieresistonos upsilondieresistonos iotadieresis.ss08 upsilondieresis.ss08 iotadieresistonos.ss08 upsilondieresistonos.ss08 Alphatonos Epsilontonos Etatonos Iotatonos Omicrontonos Upsilontonos Omegatonos Iotadieresis Iotadieresis.ss08 Upsilondieresis Upsilondieresis.ss08 Iota.ss05 Iotatonos.ss05 Iotadieresis.ss05 Iotadieresis.ss05.ss08 KaiSymbol kaiSymbol";
 name = AllLetters;
 }
 );
@@ -102,7 +102,7 @@ data = Latn;
 tag = dlng;
 },
 {
-data = Cyr;
+data = "Latn,Cyrl,Grek";
 tag = slng;
 }
 );
@@ -126,6 +126,7 @@ languagesystem latn MOL;
 languagesystem latn MAH;
 languagesystem latn CAT;
 languagesystem latn NLD;
+languagesystem grek dflt;
 ";
 name = Languagesystems;
 }
@@ -257,6 +258,11 @@ lookup locl_latn_4 {
 	sub iacute j' by jacute;
 	sub Iacute J' by Jacute;
 } locl_latn_4;
+
+script grek;
+lookup locl_grek_1 {
+	sub periodcentered by anoteleia;
+} locl_grek_1;
 ";
 tag = locl;
 },
@@ -532,6 +538,9 @@ sub Itilde by Itilde.ss05;
 sub I-cy by I-cy.ss05;
 sub Yi-cy by Yi-cy.ss05;
 sub Palochka-cy by Palochka-cy.ss05;
+sub Iota by Iota.ss05;
+sub Iotatonos by Iotatonos.ss05;
+sub Iotadieresis by Iotadieresis.ss05;
 ";
 labels = (
 {
@@ -666,6 +675,16 @@ sub dotbelowcomb by dotbelowcomb.ss08;
 sub dieresiscomb.narrow by dieresiscomb.narrow.ss08;
 sub dieresis by dieresis.ss08;
 sub dotaccent by dotaccent.ss08;
+sub Iotadieresis by Iotadieresis.ss08;
+sub Upsilondieresis by Upsilondieresis.ss08;
+sub iotadieresis by iotadieresis.ss08;
+sub upsilondieresis by upsilondieresis.ss08;
+sub iotadieresistonos by iotadieresistonos.ss08;
+sub upsilondieresistonos by upsilondieresistonos.ss08;
+sub dieresistonos by dieresistonos.ss08;
+sub anoteleia by anoteleia.ss08;
+sub questiongreek by questiongreek.ss08;
+sub Iotadieresis.ss05 by Iotadieresis.ss05.ss08;
 ";
 labels = (
 {
@@ -1329,6 +1348,182 @@ weightClass = 900;
 );
 kerningLTR = {
 "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14" = {
+Tau = {
+pi = -80;
+mu = -80;
+iotadieresis = -30;
+iotadieresis.ss08 = -20;
+iotadieresistonos = -50;
+iotadieresistonos.ss08 = -50;
+lambda = -30;
+theta = -80;
+xi = -50;
+zeta = -40;
+gamma = -50;
+nu = -50;
+chi = -80;
+};
+Gamma = {
+pi = -80;
+mu = -80;
+iotadieresis = -30;
+iotadieresis.ss08 = -20;
+iotadieresistonos = -50;
+iotadieresistonos.ss08 = -50;
+lambda = -30;
+theta = -80;
+xi = -50;
+zeta = -40;
+gamma = -50;
+nu = -50;
+chi = -80;
+};
+tau = {
+alpha = -20;
+alphatonos = -20;
+omicron = -20;
+omicrontonos = -20;
+epsilon = -20;
+epsilontonos = -20;
+sigma = -20;
+sigmafinal = -20;
+omega = -20;
+omegatonos = -20;
+theta = -20;
+delta = -20;
+phi = -20;
+};
+omicron = {
+tau = -20;
+};
+omicrontonos = {
+tau = -20;
+};
+epsilon = {
+tau = -20;
+};
+epsilontonos = {
+tau = -20;
+};
+omega = {
+tau = -20;
+};
+omegatonos = {
+tau = -20;
+};
+beta = {
+tau = -20;
+};
+delta = {
+tau = -20;
+iotadieresistonos = -10;
+};
+theta = {
+tau = -20;
+};
+rho = {
+tau = -20;
+};
+phi = {
+tau = -20;
+};
+Chi = {
+Upsilondieresis = 0;
+Upsilondieresis.ss08 = 0;
+iotadieresistonos = -10;
+iotadieresistonos.ss08 = -10;
+};
+Iotadieresis = {
+Iotadieresis = -6;
+};
+Iotadieresis.ss08 = {
+Iotadieresis.ss08 = 14;
+};
+Kappa = {
+iotadieresistonos = -10;
+iotadieresistonos.ss08 = -10;
+};
+Upsilon = {
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
+iotadieresis = -20;
+iotadieresis.ss08 = -20;
+iotadieresistonos = -10;
+iotadieresistonos.ss08 = -20;
+lambda = -10;
+xi = -30;
+zeta = -20;
+};
+Upsilondieresis = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis = 20;
+Zeta = -10;
+iotadieresis = -20;
+iotadieresistonos = -10;
+lambda = -10;
+xi = -30;
+zeta = -20;
+};
+Upsilondieresis.ss08 = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis.ss08 = 20;
+Zeta = -10;
+iotadieresis.ss08 = -20;
+iotadieresistonos.ss08 = -20;
+lambda = -10;
+xi = -30;
+zeta = -20;
+};
+Upsilontonos = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
+Zeta = -10;
+iotadieresis = -20;
+iotadieresis.ss08 = -20;
+iotadieresistonos = -10;
+iotadieresistonos.ss08 = -20;
+lambda = -10;
+xi = -30;
+zeta = -20;
+};
+Zeta = {
+iotadieresistonos = -10;
+iotadieresistonos.ss08 = -10;
+};
+iotadieresistonos = {
+Upsilondieresis = 0;
+iotadieresistonos = -4;
+};
+iotadieresistonos.ss08 = {
+Upsilondieresis.ss08 = 0;
+iotadieresistonos.ss08 = -4;
+};
+parenleft = {
+iotadieresistonos = 0;
+};
+quoteleft = {
+iotadieresistonos = 0;
+};
+quotedblleft = {
+iotadieresistonos = 0;
+};
+quotedbl = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+quotesingle = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+slash = {
+iotadieresistonos = -40;
+iotadieresis = -40;
+iotadieresistonos.ss08 = -40;
+};
 "@MMK_L_A" = {
 "@MMK_R_H" = -5;
 "@MMK_R_J" = -18;
@@ -1398,6 +1593,7 @@ t = -20;
 "@MMK_R_T" = -20;
 };
 "@MMK_L_E" = {
+Nu = -5;
 "@MMK_R_V" = 15;
 "@MMK_R_Y" = -20;
 "@MMK_R_a" = -2;
@@ -2176,9 +2372,13 @@ F = {
 "softsign-cy" = 0;
 };
 braceleft = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
 "@MMK_R_T" = -6;
 };
 bracketleft = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
 "@MMK_R_T" = 20;
 "@MMK_R_j" = 30;
 };
@@ -2218,6 +2418,182 @@ fraction = -30;
 };
 };
 "6C190511-B94A-4F5A-B519-D6E9DB0E7B93" = {
+Tau = {
+pi = -50;
+mu = -50;
+iotadieresis = 0;
+iotadieresis.ss08 = -10;
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
+lambda = -20;
+theta = -60;
+xi = -50;
+zeta = -40;
+gamma = -50;
+nu = -50;
+chi = -60;
+};
+Gamma = {
+pi = -50;
+mu = -50;
+iotadieresis = 0;
+iotadieresis.ss08 = -10;
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
+lambda = -20;
+theta = -60;
+xi = -50;
+zeta = -40;
+gamma = -50;
+nu = -50;
+chi = -60;
+};
+tau = {
+alpha = -20;
+alphatonos = -20;
+omicron = -20;
+omicrontonos = -20;
+epsilon = -20;
+epsilontonos = -20;
+sigma = -20;
+sigmafinal = -20;
+omega = -20;
+omegatonos = -20;
+theta = -20;
+delta = -20;
+phi = -20;
+};
+omicron = {
+tau = -20;
+};
+omicrontonos = {
+tau = -20;
+};
+epsilon = {
+tau = -20;
+};
+epsilontonos = {
+tau = -20;
+};
+omega = {
+tau = -20;
+};
+omegatonos = {
+tau = -20;
+};
+beta = {
+tau = -20;
+};
+delta = {
+tau = -20;
+iotadieresistonos = -10;
+};
+theta = {
+tau = -20;
+};
+rho = {
+tau = -20;
+};
+phi = {
+tau = -20;
+};
+Chi = {
+Upsilondieresis = 0;
+Upsilondieresis.ss08 = 0;
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = -20;
+};
+Iotadieresis = {
+Iotadieresis = 14;
+};
+Iotadieresis.ss08 = {
+Iotadieresis.ss08 = 34;
+};
+Kappa = {
+iotadieresistonos = -20;
+iotadieresistonos.ss08 = -20;
+};
+Upsilon = {
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
+iotadieresis = 20;
+iotadieresis.ss08 = -10;
+iotadieresistonos = 30;
+iotadieresistonos.ss08 = 10;
+lambda = 0;
+xi = -30;
+zeta = -20;
+};
+Upsilondieresis = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis = 20;
+Zeta = 10;
+iotadieresis = 20;
+iotadieresistonos = 30;
+lambda = 0;
+xi = -30;
+zeta = -20;
+};
+Upsilondieresis.ss08 = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis.ss08 = 20;
+Zeta = 10;
+iotadieresis.ss08 = -10;
+iotadieresistonos.ss08 = 10;
+lambda = 0;
+xi = -30;
+zeta = -20;
+};
+Upsilontonos = {
+Chi = 0;
+Upsilon = 20;
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
+Zeta = 10;
+iotadieresis = 20;
+iotadieresis.ss08 = -10;
+iotadieresistonos = 30;
+iotadieresistonos.ss08 = 10;
+lambda = 0;
+xi = -30;
+zeta = -20;
+};
+Zeta = {
+iotadieresistonos = -10;
+iotadieresistonos.ss08 = -10;
+};
+iotadieresistonos = {
+Upsilondieresis = 0;
+iotadieresistonos = 16;
+};
+iotadieresistonos.ss08 = {
+Upsilondieresis.ss08 = 0;
+iotadieresistonos.ss08 = 16;
+};
+parenleft = {
+iotadieresistonos = 0;
+};
+quoteleft = {
+iotadieresistonos = 0;
+};
+quotedblleft = {
+iotadieresistonos = 0;
+};
+quotedbl = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+quotesingle = {
+iotadieresistonos = 0;
+iotadieresistonos.ss08 = 0;
+};
+slash = {
+iotadieresistonos = -30;
+iotadieresis = -30;
+iotadieresistonos.ss08 = -30;
+};
 "@MMK_L_A" = {
 "@MMK_R_H" = -15;
 "@MMK_R_J" = -32;
@@ -2247,6 +2623,7 @@ fraction = -30;
 "@MMK_R_z" = -10;
 };
 "@MMK_L_B" = {
+Epsilon = -19;
 "@MMK_R_A" = -18;
 "@MMK_R_O" = -10;
 "@MMK_R_T" = -40;
@@ -2291,6 +2668,7 @@ t = -20;
 "@MMK_R_T" = -20;
 };
 "@MMK_L_E" = {
+Nu = -10;
 "@MMK_R_V" = 15;
 "@MMK_R_Y" = -20;
 "@MMK_R_a" = -8;
@@ -3090,9 +3468,13 @@ F = {
 "softsign-cy" = 0;
 };
 braceleft = {
+iotadieresistonos = 15;
+iotadieresistonos.ss08 = 15;
 "@MMK_R_T" = 10;
 };
 bracketleft = {
+iotadieresistonos = 15;
+iotadieresistonos.ss08 = 15;
 "@MMK_R_T" = 20;
 "@MMK_R_j" = 30;
 };
@@ -3132,6 +3514,182 @@ fraction = -30;
 };
 };
 "3507EE3D-0D92-4546-A145-3A991F0A2B71" = {
+Tau = {
+pi = -40;
+mu = -40;
+iotadieresis = 0;
+iotadieresis.ss08 = 0;
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
+lambda = -76;
+theta = -30;
+xi = -40;
+zeta = -30;
+gamma = 5;
+nu = 5;
+chi = -30;
+};
+Gamma = {
+pi = -40;
+mu = -40;
+iotadieresis = 0;
+iotadieresis.ss08 = 0;
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
+lambda = -76;
+theta = -30;
+xi = -40;
+zeta = -30;
+gamma = 5;
+nu = 5;
+chi = -30;
+};
+tau = {
+alpha = -12;
+alphatonos = -12;
+omicron = -12;
+omicrontonos = -12;
+epsilon = -12;
+epsilontonos = -12;
+sigma = -12;
+sigmafinal = -12;
+omega = -12;
+omegatonos = -12;
+theta = -12;
+delta = -12;
+phi = -12;
+};
+omicron = {
+tau = -12;
+};
+omicrontonos = {
+tau = -12;
+};
+epsilon = {
+tau = -12;
+};
+epsilontonos = {
+tau = -12;
+};
+omega = {
+tau = -12;
+};
+omegatonos = {
+tau = -12;
+};
+beta = {
+tau = -12;
+};
+delta = {
+tau = -12;
+iotadieresistonos = 10;
+};
+theta = {
+tau = -12;
+};
+rho = {
+tau = -12;
+};
+phi = {
+tau = -12;
+};
+Chi = {
+Upsilondieresis = 20;
+Upsilondieresis.ss08 = 20;
+iotadieresistonos = 47;
+iotadieresistonos.ss08 = 37;
+};
+Iotadieresis = {
+Iotadieresis = 124;
+};
+Iotadieresis.ss08 = {
+Iotadieresis.ss08 = 114;
+};
+Kappa = {
+iotadieresistonos = 37;
+iotadieresistonos.ss08 = 27;
+};
+Upsilon = {
+Upsilondieresis = 40;
+Upsilondieresis.ss08 = 40;
+iotadieresis = 20;
+iotadieresis.ss08 = 20;
+iotadieresistonos = 70;
+iotadieresistonos.ss08 = 60;
+lambda = -60;
+xi = -20;
+zeta = -20;
+};
+Upsilondieresis = {
+Chi = 20;
+Upsilon = 40;
+Upsilondieresis = 40;
+Zeta = -10;
+iotadieresis = 20;
+iotadieresistonos = 70;
+lambda = -60;
+xi = -20;
+zeta = -20;
+};
+Upsilondieresis.ss08 = {
+Chi = 20;
+Upsilon = 40;
+Upsilondieresis.ss08 = 40;
+Zeta = -10;
+iotadieresis.ss08 = 20;
+iotadieresistonos.ss08 = 60;
+lambda = -60;
+xi = -20;
+zeta = -20;
+};
+Upsilontonos = {
+Chi = 20;
+Upsilon = 40;
+Upsilondieresis = 40;
+Upsilondieresis.ss08 = 40;
+Zeta = -10;
+iotadieresis = 20;
+iotadieresis.ss08 = 20;
+iotadieresistonos = 70;
+iotadieresistonos.ss08 = 60;
+lambda = -60;
+xi = -20;
+zeta = -20;
+};
+Zeta = {
+iotadieresistonos = 20;
+iotadieresistonos.ss08 = 20;
+};
+iotadieresistonos = {
+Upsilondieresis = 30;
+iotadieresistonos = 62;
+};
+iotadieresistonos.ss08 = {
+Upsilondieresis.ss08 = 20;
+iotadieresistonos.ss08 = 62;
+};
+parenleft = {
+iotadieresistonos = 20;
+};
+quoteleft = {
+iotadieresistonos = 10;
+};
+quotedblleft = {
+iotadieresistonos = 10;
+};
+quotedbl = {
+iotadieresistonos = 25;
+iotadieresistonos.ss08 = 25;
+};
+quotesingle = {
+iotadieresistonos = 30;
+iotadieresistonos.ss08 = 30;
+};
+slash = {
+iotadieresistonos = 15;
+iotadieresis = -40;
+iotadieresistonos.ss08 = 0;
+};
 "@MMK_L_A" = {
 "@MMK_R_H" = -19;
 "@MMK_R_J" = -22;
@@ -3161,6 +3719,7 @@ fraction = -30;
 "@MMK_R_z" = -20;
 };
 "@MMK_L_B" = {
+Epsilon = -5;
 "@MMK_R_A" = -40;
 "@MMK_R_O" = -10;
 "@MMK_R_T" = -30;
@@ -3205,6 +3764,7 @@ t = -20;
 "@MMK_R_T" = -20;
 };
 "@MMK_L_E" = {
+Nu = -3;
 "@MMK_R_V" = 4;
 "@MMK_R_Y" = -20;
 "@MMK_R_a" = -16;
@@ -4005,9 +4565,13 @@ F = {
 "softsign-cy" = 0;
 };
 braceleft = {
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
 "@MMK_R_T" = 20;
 };
 bracketleft = {
+iotadieresistonos = 50;
+iotadieresistonos.ss08 = 50;
 "@MMK_R_T" = 20;
 "@MMK_R_j" = 30;
 };
@@ -6399,5 +6963,5 @@ O,
 };
 };
 versionMajor = 1;
-versionMinor = 900;
+versionMinor = 903;
 }
