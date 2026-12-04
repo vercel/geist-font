@@ -1,3 +1,1 @@
-import { NextFontWithVariable } from "next/dist/compiled/@next/font";
-
-export declare const GeistPixelCircle: NextFontWithVariable;
+export * from "../font.js";

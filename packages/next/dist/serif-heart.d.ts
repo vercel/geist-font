@@ -1,3 +1,1 @@
-import { NextFontWithVariable } from "next/dist/compiled/@next/font";
-
-export declare const GeistSerifHeart: NextFontWithVariable;
+export * from "../font.js";
