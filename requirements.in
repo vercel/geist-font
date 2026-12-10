@@ -1,6 +1,11 @@
 fontmake>=3.9.0
-gftools[qa]>=0.9.54
+# gftools 0.9.996 drops babelfont (which hard-requires orjson); omitting [qa]
+# drops fontbakery/collidoscope (unused since fontspector replaced fontbakery),
+# and <0.9.997 stays compatible with diffenator2's protobuf<=3.20.3 constraint.
+gftools>=0.9.996,<0.9.997
 drawbot-skia>=0.5.0
 sh>=2.0.6
 bumpfontversion>=0.4.1
 diffenator2>=0.3.8
+# Provides otfautohint used by autohintOTF: true in sources/config-Geist*.yaml
+afdko>=4.0.3

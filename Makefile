@@ -96,7 +96,9 @@ create-release-zip:
 
 venv/touchfile: requirements.txt
 	test -d venv || python3 -m venv venv
-	. venv/bin/activate; pip install -Ur requirements.txt
+	# Install with --no-deps because requirements.txt pins all transitive dependencies
+	# and intentionally omits orjson (ufolib2 falls back to stdlib json).
+	. venv/bin/activate; pip install --no-deps -Ur requirements.txt
 	touch venv/touchfile
 
 # Geist Pixel's virtual-master support only exists in an unreleased gftools dev
@@ -112,7 +114,7 @@ venv-serif/touchfile: requirements-serif.txt
 
 venv-pixel/touchfile: Makefile
 	test -d venv-pixel || python3 -m venv venv-pixel
-	. venv-pixel/bin/activate; pip install "gftools @ git+https://github.com/googlefonts/gftools@$(GFTOOLS_PIXEL_REF)"
+	. venv-pixel/bin/activate; pip install "gftools @ git+https://github.com/googlefonts/gftools@$(GFTOOLS_PIXEL_REF)" && pip uninstall -y orjson
 	touch venv-pixel/touchfile
 
 test: build.stamp
@@ -144,8 +146,11 @@ update: venv
 	venv/bin/pip install --upgrade pip-tools
 	# See https://pip-tools.readthedocs.io/en/latest/#a-note-on-resolvers for
 	# the `--resolver` flag below.
-	venv/bin/pip-compile --upgrade --verbose --resolver=backtracking requirements.in
-	venv/bin/pip-sync requirements.txt
+	venv/bin/pip-compile --strip-extras --upgrade --verbose --resolver=backtracking requirements.in
+	# Strip orjson (pulled only via gftools -> fontmake[json] -> ufolib2[json]);
+	# ufolib2 falls back to stdlib json when orjson is absent.
+	awk '/^orjson==/{skip=1;next} skip && /^[[:space:]]/{next} {skip=0;print}' requirements.txt > requirements.txt.tmp && mv requirements.txt.tmp requirements.txt
+	venv/bin/pip-sync --pip-args="--no-deps" requirements.txt
 
 	git commit -m "Update requirements" requirements.txt
 	git push
