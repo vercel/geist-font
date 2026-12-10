@@ -235,6 +235,28 @@ module.exports = {
 };
 ```
 
+### Using without Next.js
+
+`next` is an optional peer dependency, so installing `geist` in a non-Next.js project does not pull in Next.js. The `geist/font/*` entry points use `next/font/local` and still require Next.js; for other frameworks (Vite, Astro, Remix, plain HTML, …) import the CSS entry points instead:
+
+```js
+import "geist/css/sans.css";
+import "geist/css/mono.css";
+import "geist/css/pixel.css";
+import "geist/css/serif.css";
+```
+
+Each file registers the variable font with `@font-face` and defines the same CSS variable as the Next.js export, so the Tailwind CSS setup above works unchanged:
+
+| CSS entry point        | `font-family`   | CSS Variable         |
+| ---------------------- | --------------- | -------------------- |
+| `geist/css/sans.css`   | `"Geist"`       | `--font-geist-sans`  |
+| `geist/css/mono.css`   | `"Geist Mono"`  | `--font-geist-mono`  |
+| `geist/css/pixel.css`  | `"Geist Pixel"` | `--font-geist-pixel` |
+| `geist/css/serif.css`  | `"Geist Serif"` | `--font-geist-serif` |
+
+The raw font files are also exported if you want to write your own `@font-face` rules, e.g. `geist/fonts/geist-sans/Geist-Variable.woff2`.
+
 ### License
 
 The Geist font family is free and open sourced under the [SIL Open Font License](../../LICENSE.txt).

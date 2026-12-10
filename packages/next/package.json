@@ -100,11 +100,18 @@
     "./font/serif/heart": {
       "types": "./dist/serif-heart.d.ts",
       "default": "./dist/serif-heart.js"
-    }
+    },
+    "./css/*": "./dist/css/*",
+    "./fonts/*": "./dist/fonts/*"
   },
   "license": "SIL OPEN FONT LICENSE",
   "peerDependencies": {
     "next": ">=13.2.0"
+  },
+  "peerDependenciesMeta": {
+    "next": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@changesets/cli": "^2.29.8"
