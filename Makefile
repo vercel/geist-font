@@ -98,7 +98,7 @@ venv/touchfile: requirements.txt
 	test -d venv || python3 -m venv venv
 	# Install with --no-deps because requirements.txt pins all transitive dependencies
 	# and intentionally omits orjson (ufolib2 falls back to stdlib json).
-	. venv/bin/activate; pip install --no-deps -Ur requirements.txt
+	. venv/bin/activate; pip install --no-deps -Ur requirements.txt && pip uninstall -y orjson
 	touch venv/touchfile
 
 # Geist Pixel's virtual-master support only exists in an unreleased gftools dev
