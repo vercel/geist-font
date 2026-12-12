@@ -1,0 +1,50 @@
+{
+glyphname = tonos.case;
+layers = (
+{
+layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
+shapes = (
+{
+closed = 1;
+nodes = (
+(123,598,l),
+(205,738,l),
+(177,738,l),
+(101,598,l)
+);
+}
+);
+width = 600;
+},
+{
+layerId = "574EE4B9-5C1A-4E7E-9985-C08FACB65BD8";
+shapes = (
+{
+closed = 1;
+nodes = (
+(133,598,l),
+(217,738,l),
+(147,738,l),
+(91,598,l)
+);
+}
+);
+width = 600;
+},
+{
+layerId = "58B1DC7A-69F8-4375-AD2E-AC5103CCF536";
+shapes = (
+{
+closed = 1;
+nodes = (
+(160,598,l),
+(247,756,l),
+(130,756,l),
+(79,598,l)
+);
+}
+);
+width = 600;
+}
+);
+}

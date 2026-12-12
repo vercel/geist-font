@@ -1,0 +1,76 @@
+{
+glyphname = epsilontonos;
+kernLeft = o;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (270,0);
+},
+{
+name = top;
+pos = (270,530);
+}
+);
+layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
+shapes = (
+{
+ref = epsilon;
+},
+{
+pos = (170,0);
+ref = tonos;
+}
+);
+width = 530;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (280,0);
+},
+{
+name = top;
+pos = (280,530);
+}
+);
+layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
+shapes = (
+{
+ref = epsilon;
+},
+{
+pos = (180,0);
+ref = tonos;
+}
+);
+width = 540;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (316,0);
+},
+{
+name = top;
+pos = (316,540);
+}
+);
+layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
+shapes = (
+{
+ref = epsilon;
+},
+{
+pos = (216,0);
+ref = tonos;
+}
+);
+width = 625;
+}
+);
+unicode = 941;
+}
