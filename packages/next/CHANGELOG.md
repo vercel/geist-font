@@ -1,5 +1,15 @@
 # geist
 
+## 1.10.0
+
+### Minor Changes
+
+- 56a4091: Make `next` an optional peer dependency and add framework-agnostic entry points: plain CSS (`geist/css/sans.css`, `geist/css/mono.css`, `geist/css/pixel.css`, `geist/css/serif.css`) and raw font files (`geist/fonts/*`), so the package can be used without Next.js.
+
+### Patch Changes
+
+- 87b99ec: Use SPDX identifier 'OFL-1.1' for the 'license' field
+
 ## 1.9.2
 
 ### Patch Changes

@@ -1,6 +1,6 @@
 {
   "name": "geist",
-  "version": "1.9.2",
+  "version": "1.10.0",
   "description": "Geist is Vercel's font family, including Geist Sans, Geist Mono, Geist Pixel, and Geist Serif.",
   "main": "./dist/font.js",
   "type": "module",
@@ -100,11 +100,18 @@
     "./font/serif/heart": {
       "types": "./dist/serif-heart.d.ts",
       "default": "./dist/serif-heart.js"
-    }
+    },
+    "./css/*": "./dist/css/*",
+    "./fonts/*": "./dist/fonts/*"
   },
-  "license": "SIL OPEN FONT LICENSE",
+  "license": "OFL-1.1",
   "peerDependencies": {
     "next": ">=13.2.0"
+  },
+  "peerDependenciesMeta": {
+    "next": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@changesets/cli": "^2.29.8"
