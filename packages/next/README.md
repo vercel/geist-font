@@ -257,6 +257,10 @@ Each file registers the variable font with `@font-face` and defines the same CSS
 
 The raw font files are also exported if you want to write your own `@font-face` rules, e.g. `geist/fonts/geist-sans/Geist-Variable.woff2`.
 
+### OpenType features
+
+Use CSS `font-feature-settings` to enable alternate glyphs in Geist Sans and Geist Mono. For example, `font-feature-settings: "ss02" 1` selects the alternate lowercase `a`. See the [OpenType feature reference](https://github.com/vercel/geist-font/blob/main/readme.md#opentype-features) for stylistic sets, coding ligatures, and numeric features.
+
 ### License
 
 The Geist font family is free and open sourced under the [SIL Open Font License](../../LICENSE.txt).
