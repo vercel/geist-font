@@ -2243,6 +2243,12 @@ one.ss09 = {
 seven.numr = {
 fraction = -30;
 };
+"ze-cy" = {
+"de-cy" = 5;
+};
+"es-cy" = {
+"de-cy" = 5;
+};
 };
 "6C190511-B94A-4F5A-B519-D6E9DB0E7B93" = {
 "@MMK_L_A" = {
@@ -3184,6 +3190,12 @@ one.ss09 = {
 };
 seven.numr = {
 fraction = -30;
+};
+"ze-cy" = {
+"de-cy" = 5;
+};
+"es-cy" = {
+"de-cy" = 5;
 };
 };
 "3507EE3D-0D92-4546-A145-3A991F0A2B71" = {
@@ -4127,6 +4139,12 @@ one.ss09 = {
 };
 seven.numr = {
 fraction = -30;
+};
+"ze-cy" = {
+"de-cy" = 5;
+};
+"es-cy" = {
+"de-cy" = 5;
 };
 };
 };
