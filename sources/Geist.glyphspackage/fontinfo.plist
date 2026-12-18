@@ -1574,6 +1574,7 @@ N = -5;
 "@MMK_R_z" = -60;
 "El-cy" = -90;
 bracketright = 10;
+"@MMK_R_ya-cy" = -80;
 };
 "@MMK_L_U" = {
 "@MMK_R_A" = -10;
@@ -2453,6 +2454,7 @@ N = -10;
 "@MMK_R_z" = -50;
 "El-cy" = -90;
 bracketright = 20;
+"@MMK_R_ya-cy" = -90;
 };
 "@MMK_L_U" = {
 "@MMK_R_A" = -16;
@@ -3343,6 +3345,7 @@ N = -3;
 "@MMK_R_z" = -40;
 "El-cy" = -70;
 bracketright = 20;
+"@MMK_R_ya-cy" = -70;
 };
 "@MMK_L_U" = {
 "@MMK_R_A" = -30;
