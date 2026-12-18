@@ -2,7 +2,7 @@
 color = 5;
 glyphname = "softsign-cy";
 kernLeft = n;
-kernRight = o;
+kernRight = b;
 layers = (
 {
 anchors = (

@@ -1,7 +1,7 @@
 {
 color = 4;
 glyphname = "de-cy";
-kernLeft = o;
+kernLeft = n;
 kernRight = u;
 layers = (
 {

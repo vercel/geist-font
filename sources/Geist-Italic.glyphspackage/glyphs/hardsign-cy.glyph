@@ -2,7 +2,7 @@
 color = 5;
 glyphname = "hardsign-cy";
 kernLeft = t;
-kernRight = o;
+kernRight = b;
 layers = (
 {
 anchors = (

@@ -43,11 +43,11 @@ ref = "softsign-cy";
 },
 {
 alignment = -1;
-pos = (456,0);
+pos = (472,0);
 ref = idotless;
 }
 );
-width = 700;
+width = 716;
 }
 );
 metricLeft = "softsign-cy";
