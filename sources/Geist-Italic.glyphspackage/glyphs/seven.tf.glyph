@@ -11,7 +11,7 @@ pos = (55,0);
 ref = seven;
 }
 );
-width = 609;
+width = 600;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -22,7 +22,7 @@ pos = (51,0);
 ref = seven;
 }
 );
-width = 670;
+width = 660;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -33,7 +33,7 @@ pos = (38,0);
 ref = seven;
 }
 );
-width = 610;
+width = 600;
 }
 );
 }
