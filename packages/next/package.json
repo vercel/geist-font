@@ -29,6 +29,10 @@
     "vercel font"
   ],
   "exports": {
+    ".": {
+      "types": "./dist/root.d.ts",
+      "default": "./dist/font.js"
+    },
     "./font": {
       "types": "./dist/font.d.ts",
       "default": "./dist/font.js"
